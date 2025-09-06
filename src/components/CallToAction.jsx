@@ -1,6 +1,7 @@
 export default function CallToAction({ darkMode }) {
   return (
-    <section id="cta" className="relative py-20 overflow-hidden">
+    <section id="cta" className="relative py-20 overflow-hidden"   >
+          <div className={`absolute inset-0 ${darkMode ? 'bg-gray-900/80' : 'bg-white/80'}`}></div>
       {/* Background Pattern */}
       <div className="absolute inset-0 z-0 opacity-10">
         <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-purple-400 to-blue-400"></div>
@@ -19,7 +20,7 @@ export default function CallToAction({ darkMode }) {
             <button className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
               Start Free Trial
             </button>
-            <button className="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-purple-600 transition-all duration-300">
+            <button  className={` ${darkMode ? 'border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-purple-600 transition-all duration-300 ' : 'border-2 border-white text-black px-8 py-4 rounded-full font-bold hover:bg-white hover:text-purple-600 transition-all duration-300'}`}  >
               Schedule a Demo
             </button>
           </div>

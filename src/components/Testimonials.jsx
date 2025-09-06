@@ -81,7 +81,9 @@ export default function Testimonials({ darkMode }) {
                 key={index}
                 className="flex items-center justify-center w-32 h-16 bg-white dark:bg-gray-800 rounded-lg shadow-md px-4"
               >
-                <span className="font-bold text-gray-700 dark:text-gray-300">{company}</span>
+                <span  className={`p-6 rounded-2xl shadow-lg transform hover:-translate-y-2 transition-all duration-300 ${
+                darkMode ? 'bg-gray-800' : 'bg-white'
+              }`}>{company}</span>
               </div>
             ))}
           </div>
